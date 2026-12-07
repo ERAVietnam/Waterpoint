@@ -524,7 +524,7 @@ body.kinh #lo-card .xem,body.kinh #loc .xoa{text-shadow:none}
 <div id="lop-ma"></div>
 
 <div id="brand" class="k3d">
-  <img id="logo-era" src="../skin/logo-era.png" alt="ERA Vietnam" onerror="this.remove()">
+
   <div>
     <div class="ten">WATERPOINT</div>
     <div class="phu" id="brand-phu">Giỏ hàng</div>
@@ -1234,8 +1234,14 @@ var TRANG360 = {};
   'AQU-D25.04', 'AQU-D26.02', 'AQU-D26.04', 'AQU-D27.05', 'AQU-D27.06', 'AQU-D27.07',
   'AQU-D27.08', 'AQU-D27.10', 'AQU-D28.02', 'AQU-D29.07', 'AQU-D29.09', 'AQU-D29.10',
   'AQU-D29.11', 'AQU-D29.12', 'AQU-D29.13', 'AQU-D30.07', 'AQU-D30.08', 'AQU-D30.11',
-  'AQU-D30.12', 'AQU-D30.13'
-].forEach(function (m) { TRANG360[m] = '../can360/' + m.toLowerCase().replace(/\./g, '-') + '/'; });
+  'AQU-D30.12', 'AQU-D30.13',
+  /* 07/12 Anh: "cac can moi quay xong up vao day" - iPhone 05/12, trang dung boi 01-CONG-CU/realsee-local/dung_trang_pv.py */
+  'AQU-D19.02',
+  'V96-A00.01', 'V96-A00.02', 'V96-A00.05', 'V96-A00.06', 'V96-A00.17', 'V96-A00.19',
+  'V96-B00.01', 'V96-B00.02', 'V96-B00.04', 'V96-B00.05', 'V96-B00.08',
+  'V96-C00.03', 'V96-C00.04', 'V96-C00.11', 'V96-C00.18',
+  'V96-D00.01', 'V96-D00.04', 'V96-D00.05', 'V96-D00.08', 'V96-D00.12'
+].forEach(function (m) { TRANG360[m] = '../can360/' + m.toLowerCase().replace(/\./g, '-') + '/index.html'; });
 function link360(ma) {
   var c = timCanh(canhDang);
   var sp = (c && c.maSP) ? c.maSP(ma) : ma;

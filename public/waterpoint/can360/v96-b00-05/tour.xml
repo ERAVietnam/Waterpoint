@@ -1,0 +1,15 @@
+<krpano version="1.19" onstart="loadscene(get(scene[0].name));">
+  <!-- V96-B00.05 - anh 360 tu ghep tu tam goc may Realsee (dung_trang_can.py) -->
+  <control mouse="drag" zoomtocursor="false" />
+  <autorotate enabled="true" waittime="4" speed="3" horizon="0" tofov="90" />
+  <scene name="diem1" title="V96-B00.05 · điểm 1">
+    <view hlookat="0" vlookat="0" fov="90" fovmin="30" fovmax="120" maxpixelzoom="1.5" limitview="auto" />
+    <image type="CUBE" multires="true" tilesize="512"><level tiledimagewidth="1280" tiledimageheight="1280">
+			<cube url="panos/01.tiles/%s/l2/%v/l2_%s_%v_%h.jpg" />
+		</level>
+		<level tiledimagewidth="640" tiledimageheight="640">
+			<cube url="panos/01.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
+		</level></image>
+    <hotspot name="che_day" url="nadir-era.png" ath="0" atv="90" distorted="true" width="1202" height="1202" enabled="false" />
+  </scene>
+</krpano>

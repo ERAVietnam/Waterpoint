@@ -1,0 +1,8 @@
+<image type="CUBE" multires="true" tilesize="512">
+		<level tiledimagewidth="1280" tiledimageheight="1280">
+			<cube url="02.tiles/%s/l2/%v/l2_%s_%v_%h.jpg" />
+		</level>
+		<level tiledimagewidth="640" tiledimageheight="640">
+			<cube url="02.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
+		</level>
+	</image>

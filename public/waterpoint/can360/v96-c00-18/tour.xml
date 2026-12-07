@@ -1,0 +1,29 @@
+<krpano version="1.19" onstart="loadscene(get(scene[0].name));">
+  <!-- V96-C00.18 - anh 360 tu ghep tu tam goc may Realsee (dung_trang_can.py) -->
+  <control mouse="drag" zoomtocursor="false" />
+  <autorotate enabled="true" waittime="4" speed="3" horizon="0" tofov="90" />
+  <scene name="diem1" title="V96-C00.18 · điểm 1" onstart="js(chonDiem(diem1))">
+    <view hlookat="0" vlookat="0" fov="90" fovmin="30" fovmax="120" maxpixelzoom="1.5" limitview="auto" />
+    <image type="CUBE" multires="true" tilesize="512"><level tiledimagewidth="1280" tiledimageheight="1280">
+			<cube url="panos/01.tiles/%s/l2/%v/l2_%s_%v_%h.jpg" />
+		</level>
+		<level tiledimagewidth="640" tiledimageheight="640">
+			<cube url="panos/01.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
+		</level></image>
+    <hotspot name="che_day" url="nadir-era.png" ath="0" atv="90" distorted="true" width="1202" height="1202" enabled="false" />
+    <hotspot name="den_2" url="vong.png" ath="95.50" atv="14.54" distorted="true" rx="-75.46" width="160" height="160" alpha="0.9" zorder="2" onover="tween(alpha,1);tween(scale,1.12)" onout="tween(alpha,0.9);tween(scale,1)" onclick="loadscene(diem2,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,24.30);" />
+    <hotspot name="cot_2" url="cot-360.png" ath="95.50" atv="14.54" edge="bottom" scale="0.45" zorder="3" tooltip="Sang điểm 2" onover="tween(scale,0.52)" onout="tween(scale,0.45)" onclick="loadscene(diem2,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,24.30);" />
+  </scene>
+  <scene name="diem2" title="V96-C00.18 · điểm 2" onstart="js(chonDiem(diem2))">
+    <view hlookat="0" vlookat="0" fov="90" fovmin="30" fovmax="120" maxpixelzoom="1.5" limitview="auto" />
+    <image type="CUBE" multires="true" tilesize="512"><level tiledimagewidth="1280" tiledimageheight="1280">
+			<cube url="panos/02.tiles/%s/l2/%v/l2_%s_%v_%h.jpg" />
+		</level>
+		<level tiledimagewidth="640" tiledimageheight="640">
+			<cube url="panos/02.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
+		</level></image>
+    <hotspot name="che_day" url="nadir-era.png" ath="0" atv="90" distorted="true" width="1202" height="1202" enabled="false" />
+    <hotspot name="den_1" url="vong.png" ath="-60.20" atv="14.56" distorted="true" rx="-75.44" width="160" height="160" alpha="0.9" zorder="2" onover="tween(alpha,1);tween(scale,1.12)" onout="tween(alpha,0.9);tween(scale,1)" onclick="loadscene(diem1,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,-24.30);" />
+    <hotspot name="cot_1" url="cot-360.png" ath="-60.20" atv="14.56" edge="bottom" scale="0.45" zorder="3" tooltip="Sang điểm 1" onover="tween(scale,0.52)" onout="tween(scale,0.45)" onclick="loadscene(diem1,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,-24.30);" />
+  </scene>
+</krpano>
