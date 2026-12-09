@@ -10,6 +10,6 @@
 		<level tiledimagewidth="640" tiledimageheight="640">
 			<cube url="panos/01.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
 		</level></image>
-    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="2003" height="2003" enabled="false" />
+    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="1019" height="1019" enabled="false" />
   </scene>
 </krpano>

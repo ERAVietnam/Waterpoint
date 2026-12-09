@@ -10,7 +10,7 @@
 		<level tiledimagewidth="640" tiledimageheight="640">
 			<cube url="panos/01.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
 		</level></image>
-    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="2003" height="2003" enabled="false" />
+    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="1019" height="1019" enabled="false" />
     <hotspot name="den_2" url="vong.png" ath="95.50" atv="14.54" distorted="true" rx="-75.46" width="160" height="160" alpha="0.9" zorder="2" onover="tween(alpha,1);tween(scale,1.12)" onout="tween(alpha,0.9);tween(scale,1)" onclick="loadscene(diem2,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,24.30);" />
     <hotspot name="cot_2" url="cot-360.png" ath="95.50" atv="14.54" edge="bottom" scale="0.45" zorder="3" tooltip="Sang điểm 2" onover="tween(scale,0.52)" onout="tween(scale,0.45)" onclick="loadscene(diem2,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,24.30);" />
   </scene>
@@ -22,7 +22,7 @@
 		<level tiledimagewidth="640" tiledimageheight="640">
 			<cube url="panos/02.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
 		</level></image>
-    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="2003" height="2003" enabled="false" />
+    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="1019" height="1019" enabled="false" />
     <hotspot name="den_1" url="vong.png" ath="-60.20" atv="14.56" distorted="true" rx="-75.44" width="160" height="160" alpha="0.9" zorder="2" onover="tween(alpha,1);tween(scale,1.12)" onout="tween(alpha,0.9);tween(scale,1)" onclick="loadscene(diem1,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,-24.30);" />
     <hotspot name="cot_1" url="cot-360.png" ath="-60.20" atv="14.56" edge="bottom" scale="0.45" zorder="3" tooltip="Sang điểm 1" onover="tween(scale,0.52)" onout="tween(scale,0.45)" onclick="loadscene(diem1,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,-24.30);" />
   </scene>

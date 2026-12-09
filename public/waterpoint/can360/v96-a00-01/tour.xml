@@ -10,9 +10,9 @@
 		<level tiledimagewidth="640" tiledimageheight="640">
 			<cube url="panos/01.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
 		</level></image>
-    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="2003" height="2003" enabled="false" />
-    <hotspot name="den_2" url="vong.png" ath="91.50" atv="20.70" distorted="true" rx="-69.30" width="218" height="218" alpha="0.9" zorder="2" onover="tween(alpha,1);tween(scale,1.12)" onout="tween(alpha,0.9);tween(scale,1)" onclick="loadscene(diem2,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,1.60);" />
-    <hotspot name="cot_2" url="cot-360.png" ath="91.50" atv="20.70" edge="bottom" scale="0.60" zorder="3" tooltip="Sang điểm 2" onover="tween(scale,0.69)" onout="tween(scale,0.60)" onclick="loadscene(diem2,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,1.60);" />
+    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="1019" height="1019" enabled="false" />
+    <hotspot name="den_2" url="vong.png" ath="89.60" atv="20.70" distorted="true" rx="-69.30" width="218" height="218" alpha="0.9" zorder="2" onover="tween(alpha,1);tween(scale,1.12)" onout="tween(alpha,0.9);tween(scale,1)" onclick="loadscene(diem2,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,1.40);" />
+    <hotspot name="cot_2" url="cot-360.png" ath="89.60" atv="20.70" edge="bottom" scale="0.60" zorder="3" tooltip="Sang điểm 2" onover="tween(scale,0.69)" onout="tween(scale,0.60)" onclick="loadscene(diem2,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,1.40);" />
   </scene>
   <scene name="diem2" title="V96-A00.01 · điểm 2" onstart="js(chonDiem(diem2))">
     <view hlookat="0" vlookat="0" fov="90" fovmin="30" fovmax="120" maxpixelzoom="1.5" limitview="auto" />
@@ -22,8 +22,8 @@
 		<level tiledimagewidth="640" tiledimageheight="640">
 			<cube url="panos/02.tiles/%s/l1/%v/l1_%s_%v_%h.jpg" />
 		</level></image>
-    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="2003" height="2003" enabled="false" />
-    <hotspot name="den_1" url="vong.png" ath="-86.90" atv="19.75" distorted="true" rx="-70.25" width="220" height="220" alpha="0.9" zorder="2" onover="tween(alpha,1);tween(scale,1.12)" onout="tween(alpha,0.9);tween(scale,1)" onclick="loadscene(diem1,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,-1.60);" />
-    <hotspot name="cot_1" url="cot-360.png" ath="-86.90" atv="19.75" edge="bottom" scale="0.60" zorder="3" tooltip="Sang điểm 1" onover="tween(scale,0.69)" onout="tween(scale,0.60)" onclick="loadscene(diem1,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,-1.60);" />
+    <hotspot name="che_day" url="chi-nha.png" ath="0" atv="90" distorted="true" width="1019" height="1019" enabled="false" />
+    <hotspot name="den_1" url="vong.png" ath="-89.00" atv="19.75" distorted="true" rx="-70.25" width="220" height="220" alpha="0.9" zorder="2" onover="tween(alpha,1);tween(scale,1.12)" onout="tween(alpha,0.9);tween(scale,1)" onclick="loadscene(diem1,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,-1.40);" />
+    <hotspot name="cot_1" url="cot-360.png" ath="-89.00" atv="19.75" edge="bottom" scale="0.60" zorder="3" tooltip="Sang điểm 1" onover="tween(scale,0.69)" onout="tween(scale,0.60)" onclick="loadscene(diem1,null,MERGE|KEEPVIEW,BLEND(0.6));add(view.hlookat,-1.40);" />
   </scene>
 </krpano>
